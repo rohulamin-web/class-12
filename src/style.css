@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+
+
+.contaner {
+    width: 1230px;
+   margin: 20px auto;
+    background-color:#DBECFD;
+    /* height: 500px; */
+}
+
+.contaner1{
+     width: 1200px;
+    margin: 20px auto;
+    background-color: #DBECFD;
+    /* height: 500px; */
+}
